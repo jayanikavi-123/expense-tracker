@@ -1,0 +1,30 @@
+### Get all expenses
+GET http://localhost:3000/api/expenses
+
+### Create a new expense
+POST http://localhost:3000/api/expenses
+Content-Type: application/json
+
+{
+  "title": "Groceries",
+  "amount": 850.50,
+  "category": "Food",
+  "date": "2026-07-15"
+}
+
+### Get a single expense (replace :id with a real id from the GET all response)
+GET http://localhost:3000/api/expenses/REPLACE_WITH_ID
+
+### Update an expense (replace :id)
+PUT http://localhost:3000/api/expenses/REPLACE_WITH_ID
+Content-Type: application/json
+
+{
+  "title": "Groceries (updated)",
+  "amount": 920,
+  "category": "Food",
+  "date": "2026-07-15"
+}
+
+### Delete an expense (replace :id)
+DELETE http://localhost:3000/api/expenses/REPLACE_WITH_ID
